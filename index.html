@@ -1,0 +1,689 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rohail Rahmat - Full Stack Python Developer</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div class="scroll-progress" id="scrollProgress"></div>
+<div class="main-bg"></div>
+<div class="particles" id="particles"></div>
+
+<div class="fixed inset-0 overflow-hidden pointer-events-none">
+    <div class="blob-animated absolute -top-40 -left-40 w-96 h-96 bg-gradient-to-br from-purple-600 to-blue-600 rounded-full mix-blend-multiply filter blur-3xl opacity-20"></div>
+    <div class="blob-animated absolute -bottom-40 -right-40 w-96 h-96 bg-gradient-to-br from-blue-600 to-purple-600 rounded-full mix-blend-multiply filter blur-3xl opacity-20" style="animation-delay: 2s;"></div>
+    <div class="blob-animated absolute top-1/2 left-1/2 w-96 h-96 bg-gradient-to-br from-pink-600 to-purple-600 rounded-full mix-blend-multiply filter blur-3xl opacity-20" style="animation-delay: 4s;"></div>
+</div>
+
+<nav id="navbar" class="fixed top-0 w-full z-50 transition-all duration-300">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="flex justify-between items-center h-20">
+            <div class="flex items-center gap-3 rotate-left">
+                <div class="w-12 h-12 bg-gradient-to-br from-purple-500 to-blue-600 rounded-xl flex items-center justify-center text-white font-bold text-xl shadow-2xl glow-pulse">
+                    RR
+                </div>
+                <span class="text-white font-bold text-2xl">Rohail Rahmat</span>
+            </div>
+
+            <div class="hidden md:flex gap-1 rotate-top">
+                <a href="#home" class="nav-link px-5 py-3 text-gray-300 hover:text-purple-400 transition-all duration-300 rounded-lg hover:bg-purple-500/10 font-medium">Home</a>
+                <a href="#about" class="nav-link px-5 py-3 text-gray-300 hover:text-purple-400 transition-all duration-300 rounded-lg hover:bg-purple-500/10 font-medium">About</a>
+                <a href="#skills" class="nav-link px-5 py-3 text-gray-300 hover:text-purple-400 transition-all duration-300 rounded-lg hover:bg-purple-500/10 font-medium">Skills</a>
+                <a href="#projects" class="nav-link px-5 py-3 text-gray-300 hover:text-purple-400 transition-all duration-300 rounded-lg hover:bg-purple-500/10 font-medium">Projects</a>
+                <a href="#contact" class="nav-link px-5 py-3 text-gray-300 hover:text-purple-400 transition-all duration-300 rounded-lg hover:bg-purple-500/10 font-medium">Contact</a>
+            </div>
+
+            <div class="flex items-center gap-4">
+                <button class="hidden md:block btn-advanced px-8 py-3 rounded-xl text-white font-bold text-base shadow-2xl rotate-right" onclick="scrollToSection('contact')">
+                    <span class="relative z-10">Hire Me</span>
+                </button>
+                <button class="md:hidden text-white text-2xl" onclick="toggleMobileMenu()">
+                    <i class="fas fa-bars"></i>
+                </button>
+            </div>
+        </div>
+
+        <div id="mobileMenu" class="mobile-menu md:hidden pb-4">
+            <a href="#home" class="block px-5 py-3 text-gray-300 hover:text-purple-400 transition-all" onclick="closeMobileMenu()">Home</a>
+            <a href="#about" class="block px-5 py-3 text-gray-300 hover:text-purple-400 transition-all" onclick="closeMobileMenu()">About</a>
+            <a href="#skills" class="block px-5 py-3 text-gray-300 hover:text-purple-400 transition-all" onclick="closeMobileMenu()">Skills</a>
+            <a href="#projects" class="block px-5 py-3 text-gray-300 hover:text-purple-400 transition-all" onclick="closeMobileMenu()">Projects</a>
+            <a href="#contact" class="block px-5 py-3 text-gray-300 hover:text-purple-400 transition-all" onclick="closeMobileMenu()">Contact</a>
+        </div>
+    </div>
+</nav>
+
+<section id="home" class="min-h-screen pt-32 pb-20 flex items-center relative">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 w-full relative z-10">
+        <div class="grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
+            <div>
+                <div class="rotate-left" style="animation-delay: 0.2s;">
+                    <div class="inline-flex items-center gap-3 mb-8 glass-advanced px-5 py-3 rounded-full">
+                        <span class="w-3 h-3 bg-gradient-to-r from-green-400 to-emerald-400 rounded-full animate-pulse shadow-lg"></span>
+                        <span class="text-sm text-purple-300 font-semibold">Available for Freelance Projects</span>
+                    </div>
+                </div>
+
+                <h1 class="text-6xl lg:text-8xl font-extrabold mb-8 leading-tight">
+                    <span class="block text-white rotate-left" style="animation-delay: 0.3s;">Hi, I'm</span>
+                    <span class="gradient-text-animated text-7xl lg:text-9xl" style="animation-delay: 0.4s;">Rohail</span>
+                </h1>
+
+                <div class="rotate-left" style="animation-delay: 0.5s;">
+                    <div class="typewriter text-2xl text-gray-300 mb-8 font-medium">
+                        Full Stack Python Developer
+                    </div>
+                </div>
+
+                <p class="text-gray-400 mb-10 text-xl max-w-xl leading-relaxed rotate-right" style="animation-delay: 0.6s;">
+                    Crafting powerful, scalable backend systems and stunning web applications. From Django REST APIs to AI automation, I transform complex challenges into elegant solutions.
+                </p>
+
+                <div class="flex flex-col sm:flex-row gap-5 rotate-bottom" style="animation-delay: 0.7s;">
+                    <button class="btn-advanced px-10 py-5 rounded-xl text-white font-bold text-lg flex items-center justify-center gap-3 group" onclick="scrollToSection('projects')">
+                        <span class="relative z-10">Explore My Work</span>
+                        <i class="fas fa-arrow-right group-hover:translate-x-2 transition-transform relative z-10"></i>
+                    </button>
+                    <button class="px-10 py-5 rounded-xl border-2 border-purple-500 text-purple-400 font-bold text-lg hover:bg-purple-500/10 transition-all hover:scale-105 hover:shadow-2xl" onclick="downloadCV()">
+                        <i class="fas fa-download mr-2"></i>Download CV
+                    </button>
+                </div>
+
+                <div class="grid grid-cols-3 gap-8 mt-16 pt-12 border-t border-purple-500/20">
+                    <div class="rotate-left count-animation" style="animation-delay: 1s;">
+                        <p class="text-4xl font-extrabold gradient-text-animated" data-target="50">0</p>
+                        <p class="text-gray-400 text-sm font-medium mt-2">Projects Completed</p>
+                    </div>
+                    <div class="rotate-top count-animation" style="animation-delay: 1.2s;">
+                        <p class="text-4xl font-extrabold gradient-text-animated" data-target="2">0</p>
+                        <p class="text-gray-400 text-sm font-medium mt-2">Years Experience</p>
+                    </div>
+                    <div class="rotate-right count-animation" style="animation-delay: 1.4s;">
+                        <p class="text-4xl font-extrabold gradient-text-animated" data-target="50">0</p>
+                        <p class="text-gray-400 text-sm font-medium mt-2">Happy Clients</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="hidden lg:flex items-center justify-center relative h-full">
+                <div class="float-smooth w-full max-w-lg">
+                    <div class="glass-advanced rounded-3xl p-10 space-y-5 glow-pulse border-2 border-purple-500/40 rotate-right" style="animation-delay: 0.8s;">
+                        <div class="flex gap-3">
+                            <div class="w-4 h-4 rounded-full bg-red-500 shadow-lg"></div>
+                            <div class="w-4 h-4 rounded-full bg-yellow-500 shadow-lg"></div>
+                            <div class="w-4 h-4 rounded-full bg-green-500 shadow-lg"></div>
+                        </div>
+                        <div class="font-mono text-base text-purple-300 space-y-2">
+                            <div class="text-blue-400">class Developer:</div>
+                            <div class="ml-6 text-green-400">name = "Rohail Rahmat"</div>
+                            <div class="ml-6 text-yellow-400">skills = ["Python", "Django"]</div>
+                            <div class="ml-6 text-pink-400">passion = "Innovation"</div>
+                        </div>
+                    </div>
+
+                    <div class="absolute -top-12 -right-12 glass-advanced px-6 py-3 rounded-xl text-base font-bold text-purple-300 border-2 border-purple-500/50 shadow-2xl rotate-top icon-bounce" style="animation-delay: 1s;">
+                        <i class="fas fa-star text-yellow-400 mr-2"></i>Python Expert
+                    </div>
+                    <div class="absolute -bottom-12 -left-12 glass-advanced px-6 py-3 rounded-xl text-base font-bold text-blue-300 border-2 border-blue-500/50 shadow-2xl rotate-bottom icon-bounce" style="animation-delay: 1.5s; animation-delay: 1.2s;">
+                        <i class="fas fa-code text-blue-400 mr-2"></i>Full Stack
+                    </div>
+                    <div class="absolute top-1/2 -right-16 glass-advanced px-6 py-3 rounded-xl text-base font-bold text-emerald-300 border-2 border-emerald-500/50 shadow-2xl rotate-right icon-bounce" style="animation-delay: 1.4s;">
+                        <i class="fas fa-robot text-emerald-400 mr-2"></i>AI Ready
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section id="about" class="py-28 bg-gradient-to-b from-slate-900/50 to-slate-950 relative">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="text-center mb-20 reveal-element">
+            <h2 class="text-6xl font-extrabold mb-6 text-white">About Me</h2>
+            <div class="w-24 h-1.5 bg-gradient-to-r from-purple-500 to-blue-500 mx-auto rounded-full shadow-lg"></div>
+        </div>
+
+        <div class="grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
+            <div class="reveal-element rotate-left">
+                <div class="relative group">
+                    <div class="absolute inset-0 bg-gradient-to-br from-purple-600 to-blue-600 rounded-3xl blur-3xl opacity-30 group-hover:opacity-50 transition-opacity"></div>
+                    <div class="relative glass-advanced rounded-3xl p-10 border-2 border-purple-500/30 card-3d-advanced">
+                        <div class="w-full h-96 bg-gradient-to-br from-purple-500 via-blue-600 to-purple-500 rounded-2xl overflow-hidden shadow-2xl">
+                            <img src="./assets/2.jpeg" alt="Rohail Rahmat" class="w-full h-auto object-cover hover:scale-110 transition-transform duration-700">
+                        </div>
+                        <div class="absolute -bottom-6 -right-6 glass-advanced px-6 py-4 rounded-xl border-2 border-purple-500/50 shadow-2xl">
+                            <div class="flex items-center gap-3">
+                                <div class="w-3 h-3 bg-green-400 rounded-full animate-pulse"></div>
+                                <span class="text-white font-bold">Available Now</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="reveal-element rotate-right space-y-8">
+                <h3 class="text-4xl font-extrabold text-white leading-tight">Full Stack Developer & Python Enthusiast</h3>
+
+                <p class="text-gray-300 text-lg leading-relaxed">
+                    I'm a <span class="text-purple-400 font-bold">21-year-old</span> full stack developer from Gilgit, Pakistan, passionate about building <span class="text-blue-400 font-bold">scalable backend systems</span> and elegant web applications. With <span class="text-emerald-400 font-bold">2+ years</span> of professional experience, I've mastered Python, Django, Flask, and modern frontend technologies.
+                </p>
+
+                <p class="text-gray-300 text-lg leading-relaxed">
+                    What started as curiosity evolved into mastering full-stack development. Today, I specialize in <span class="text-purple-400 font-bold">Python backend development</span>, <span class="text-blue-400 font-bold">RESTful APIs</span>, and <span class="text-emerald-400 font-bold">AI automation</span>. I turn complex problems into simple, elegant solutions.
+                </p>
+
+                <div class="space-y-5 mt-8">
+                    <div class="flex items-center gap-5 glass-advanced p-5 rounded-2xl card-3d-advanced border border-purple-500/20 hover:border-purple-500/50 transition-all">
+                        <div class="w-16 h-16 rounded-xl bg-gradient-to-br from-purple-500 to-blue-600 flex items-center justify-center text-white flex-shrink-0 shadow-lg hover-rotate">
+                            <i class="fas fa-code text-2xl"></i>
+                        </div>
+                        <div>
+                            <h4 class="text-white font-bold text-lg">Problem Solver</h4>
+                            <p class="text-gray-400">Breaking down complexity into elegant solutions</p>
+                        </div>
+                    </div>
+
+                    <div class="flex items-center gap-5 glass-advanced p-5 rounded-2xl card-3d-advanced border border-blue-500/20 hover:border-blue-500/50 transition-all">
+                        <div class="w-16 h-16 rounded-xl bg-gradient-to-br from-blue-500 to-cyan-600 flex items-center justify-center text-white flex-shrink-0 shadow-lg hover-rotate">
+                            <i class="fas fa-rocket text-2xl"></i>
+                        </div>
+                        <div>
+                            <h4 class="text-white font-bold text-lg">Performance Focused</h4>
+                            <p class="text-gray-400">Optimized code that scales with your business</p>
+                        </div>
+                    </div>
+
+                    <div class="flex items-center gap-5 glass-advanced p-5 rounded-2xl card-3d-advanced border border-emerald-500/20 hover:border-emerald-500/50 transition-all">
+                        <div class="w-16 h-16 rounded-xl bg-gradient-to-br from-emerald-500 to-teal-600 flex items-center justify-center text-white flex-shrink-0 shadow-lg hover-rotate">
+                            <i class="fas fa-sync text-2xl"></i>
+                        </div>
+                        <div>
+                            <h4 class="text-white font-bold text-lg">Continuous Learner</h4>
+                            <p class="text-gray-400">Always evolving with cutting-edge technologies</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Skills Section -->
+<section id="skills" class="py-28 bg-slate-950 relative overflow-hidden">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="text-center mb-20 reveal-element">
+            <h2 class="text-6xl font-extrabold mb-6 text-white">Technical Expertise</h2>
+            <div class="w-24 h-1.5 bg-gradient-to-r from-purple-500 to-blue-500 mx-auto rounded-full shadow-lg"></div>
+            <p class="text-gray-400 text-xl mt-6">Mastering technologies that power modern applications</p>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-16 mb-20">
+            <!-- Backend Skills -->
+            <div class="reveal-element rotate-left">
+                <div class="glass-advanced rounded-3xl p-8 border-2 border-purple-500/30 card-3d-advanced">
+                    <div class="flex items-center gap-4 mb-10">
+                        <div class="w-16 h-16 rounded-xl bg-gradient-to-br from-purple-500 to-blue-600 flex items-center justify-center shadow-lg">
+                            <i class="fas fa-server text-white text-2xl"></i>
+                        </div>
+                        <h3 class="text-3xl font-bold text-white">Backend & APIs</h3>
+                    </div>
+                    <div class="space-y-7">
+                        <div>
+                            <div class="flex justify-between mb-4">
+                                <span class="text-white font-bold text-lg">Python</span>
+                                <span class="text-purple-400 font-bold text-lg">95%</span>
+                            </div>
+                            <div class="h-3 bg-slate-800 rounded-full overflow-hidden">
+                                <div class="skill-bar h-full bg-gradient-to-r from-purple-500 to-blue-600 rounded-full shadow-lg" style="width: 95%"></div>
+                            </div>
+                        </div>
+
+                        <div>
+                            <div class="flex justify-between mb-4">
+                                <span class="text-white font-bold text-lg">Django & DRF</span>
+                                <span class="text-purple-400 font-bold text-lg">90%</span>
+                            </div>
+                            <div class="h-3 bg-slate-800 rounded-full overflow-hidden">
+                                <div class="skill-bar h-full bg-gradient-to-r from-purple-500 to-blue-600 rounded-full shadow-lg" style="width: 90%; animation-delay: 0.2s;"></div>
+                            </div>
+                        </div>
+
+                        <div>
+                            <div class="flex justify-between mb-4">
+                                <span class="text-white font-bold text-lg">Flask</span>
+                                <span class="text-purple-400 font-bold text-lg">85%</span>
+                            </div>
+                            <div class="h-3 bg-slate-800 rounded-full overflow-hidden">
+                                <div class="skill-bar h-full bg-gradient-to-r from-purple-500 to-blue-600 rounded-full shadow-lg" style="width: 85%; animation-delay: 0.4s;"></div>
+                            </div>
+                        </div>
+
+                        <div>
+                            <div class="flex justify-between mb-4">
+                                <span class="text-white font-bold text-lg">RESTful APIs</span>
+                                <span class="text-purple-400 font-bold text-lg">92%</span>
+                            </div>
+                            <div class="h-3 bg-slate-800 rounded-full overflow-hidden">
+                                <div class="skill-bar h-full bg-gradient-to-r from-purple-500 to-blue-600 rounded-full shadow-lg" style="width: 92%; animation-delay: 0.6s;"></div>
+                            </div>
+                        </div>
+
+                        <div>
+                            <div class="flex justify-between mb-4">
+                                <span class="text-white font-bold text-lg">Database Design</span>
+                                <span class="text-purple-400 font-bold text-lg">88%</span>
+                            </div>
+                            <div class="h-3 bg-slate-800 rounded-full overflow-hidden">
+                                <div class="skill-bar h-full bg-gradient-to-r from-purple-500 to-blue-600 rounded-full shadow-lg" style="width: 88%; animation-delay: 0.8s;"></div>
+                            </div>
+                        </div>
+
+                        <div>
+                            <div class="flex justify-between mb-4">
+                                <span class="text-white font-bold text-lg">FastAPI</span>
+                                <span class="text-purple-400 font-bold text-lg">80%</span>
+                            </div>
+                            <div class="h-3 bg-slate-800 rounded-full overflow-hidden">
+                                <div class="skill-bar h-full bg-gradient-to-r from-purple-500 to-blue-600 rounded-full shadow-lg" style="width: 80%; animation-delay: 1s;"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Frontend & Tools -->
+            <div class="reveal-element rotate-right">
+                <div class="glass-advanced rounded-3xl p-8 border-2 border-blue-500/30 card-3d-advanced">
+                    <div class="flex items-center gap-4 mb-10">
+                        <div class="w-16 h-16 rounded-xl bg-gradient-to-br from-blue-500 to-cyan-600 flex items-center justify-center shadow-lg">
+                            <i class="fas fa-laptop-code text-white text-2xl"></i>
+                        </div>
+                        <h3 class="text-3xl font-bold text-white">Frontend & DevOps</h3>
+                    </div>
+                    <div class="space-y-7">
+                        <div>
+                            <div class="flex justify-between mb-4">
+                                <span class="text-white font-bold text-lg">JavaScript & React</span>
+                                <span class="text-blue-400 font-bold text-lg">85%</span>
+                            </div>
+                            <div class="h-3 bg-slate-800 rounded-full overflow-hidden">
+                                <div class="skill-bar h-full bg-gradient-to-r from-blue-500 to-cyan-600 rounded-full shadow-lg" style="width: 85%"></div>
+                            </div>
+                        </div>
+
+                        <div>
+                            <div class="flex justify-between mb-4">
+                                <span class="text-white font-bold text-lg">HTML & CSS</span>
+                                <span class="text-blue-400 font-bold text-lg">90%</span>
+                            </div>
+                            <div class="h-3 bg-slate-800 rounded-full overflow-hidden">
+                                <div class="skill-bar h-full bg-gradient-to-r from-blue-500 to-cyan-600 rounded-full shadow-lg" style="width: 90%; animation-delay: 0.2s;"></div>
+                            </div>
+                        </div>
+
+                        <div>
+                            <div class="flex justify-between mb-4">
+                                <span class="text-white font-bold text-lg">Git & GitHub</span>
+                                <span class="text-blue-400 font-bold text-lg">88%</span>
+                            </div>
+                            <div class="h-3 bg-slate-800 rounded-full overflow-hidden">
+                                <div class="skill-bar h-full bg-gradient-to-r from-blue-500 to-cyan-600 rounded-full shadow-lg" style="width: 88%; animation-delay: 0.4s;"></div>
+                            </div>
+                        </div>
+
+                        <div>
+                            <div class="flex justify-between mb-4">
+                                <span class="text-white font-bold text-lg">Docker & Deployment</span>
+                                <span class="text-blue-400 font-bold text-lg">82%</span>
+                            </div>
+                            <div class="h-3 bg-slate-800 rounded-full overflow-hidden">
+                                <div class="skill-bar h-full bg-gradient-to-r from-blue-500 to-cyan-600 rounded-full shadow-lg" style="width: 82%; animation-delay: 0.6s;"></div>
+                            </div>
+                        </div>
+
+                        <div>
+                            <div class="flex justify-between mb-4">
+                                <span class="text-white font-bold text-lg">Linux & Bash</span>
+                                <span class="text-blue-400 font-bold text-lg">85%</span>
+                            </div>
+                            <div class="h-3 bg-slate-800 rounded-full overflow-hidden">
+                                <div class="skill-bar h-full bg-gradient-to-r from-blue-500 to-cyan-600 rounded-full shadow-lg" style="width: 85%; animation-delay: 0.8s;"></div>
+                            </div>
+                        </div>
+
+                        <div>
+                            <div class="flex justify-between mb-4">
+                                <span class="text-white font-bold text-lg">AI & Machine Learning</span>
+                                <span class="text-blue-400 font-bold text-lg">75%</span>
+                            </div>
+                            <div class="h-3 bg-slate-800 rounded-full overflow-hidden">
+                                <div class="skill-bar h-full bg-gradient-to-r from-blue-500 to-cyan-600 rounded-full shadow-lg" style="width: 75%; animation-delay: 1s;"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Tech Stack -->
+        <div class="reveal-element">
+            <h3 class="text-3xl font-bold text-white mb-12 text-center">Technology Stack</h3>
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-6">
+                <div class="glass-advanced rounded-2xl p-6 flex flex-col items-center justify-center gap-4 card-3d-advanced border border-purple-500/30 hover:border-purple-500/60 transition-all rotate-bottom" style="animation-delay: 0.1s;">
+                    <i class="fab fa-python text-blue-400 text-5xl hover-rotate"></i>
+                    <span class="text-white font-bold text-lg">Python</span>
+                </div>
+                <div class="glass-advanced rounded-2xl p-6 flex flex-col items-center justify-center gap-4 card-3d-advanced border border-purple-500/30 hover:border-purple-500/60 transition-all rotate-bottom" style="animation-delay: 0.2s;">
+                    <i class="fas fa-database text-purple-400 text-5xl hover-rotate"></i>
+                    <span class="text-white font-bold text-lg">PostgreSQL</span>
+                </div>
+                <div class="glass-advanced rounded-2xl p-6 flex flex-col items-center justify-center gap-4 card-3d-advanced border border-purple-500/30 hover:border-purple-500/60 transition-all rotate-bottom" style="animation-delay: 0.3s;">
+                    <i class="fas fa-cube text-green-400 text-5xl hover-rotate"></i>
+                    <span class="text-white font-bold text-lg">Django</span>
+                </div>
+                <div class="glass-advanced rounded-2xl p-6 flex flex-col items-center justify-center gap-4 card-3d-advanced border border-purple-500/30 hover:border-purple-500/60 transition-all rotate-bottom" style="animation-delay: 0.4s;">
+                    <i class="fas fa-server text-indigo-400 text-5xl hover-rotate"></i>
+                    <span class="text-white font-bold text-lg">FastAPI</span>
+                </div>
+                <div class="glass-advanced rounded-2xl p-6 flex flex-col items-center justify-center gap-4 card-3d-advanced border border-blue-500/30 hover:border-blue-500/60 transition-all rotate-top" style="animation-delay: 0.5s;">
+                    <i class="fab fa-react text-cyan-400 text-5xl hover-rotate"></i>
+                    <span class="text-white font-bold text-lg">React</span>
+                </div>
+                <div class="glass-advanced rounded-2xl p-6 flex flex-col items-center justify-center gap-4 card-3d-advanced border border-blue-500/30 hover:border-blue-500/60 transition-all rotate-top" style="animation-delay: 0.6s;">
+                    <i class="fab fa-docker text-blue-300 text-5xl hover-rotate"></i>
+                    <span class="text-white font-bold text-lg">Docker</span>
+                </div>
+                <div class="glass-advanced rounded-2xl p-6 flex flex-col items-center justify-center gap-4 card-3d-advanced border border-blue-500/30 hover:border-blue-500/60 transition-all rotate-top" style="animation-delay: 0.7s;">
+                    <i class="fab fa-git-alt text-orange-400 text-5xl hover-rotate"></i>
+                    <span class="text-white font-bold text-lg">Git</span>
+                </div>
+                <div class="glass-advanced rounded-2xl p-6 flex flex-col items-center justify-center gap-4 card-3d-advanced border border-blue-500/30 hover:border-blue-500/60 transition-all rotate-top" style="animation-delay: 0.8s;">
+                    <i class="fas fa-leaf text-green-500 text-5xl hover-rotate"></i>
+                    <span class="text-white font-bold text-lg">MongoDB</span>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Projects Section -->
+<section id="projects" class="py-28 bg-gradient-to-b from-slate-950 to-slate-900/50 relative">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="text-center mb-20 reveal-element">
+            <h2 class="text-6xl font-extrabold mb-6 text-white">Featured Projects</h2>
+            <div class="w-24 h-1.5 bg-gradient-to-r from-purple-500 to-blue-500 mx-auto rounded-full shadow-lg"></div>
+            <p class="text-gray-400 text-xl mt-6">Showcasing excellence through real-world solutions</p>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-10">
+            <!-- Project 1 -->
+            <div class="reveal-element rotate-left card-3d-advanced glass-advanced rounded-3xl overflow-hidden border-2 border-purple-500/30 hover:border-purple-500/60 transition-all">
+                <div class="h-64 bg-gradient-to-br from-purple-600 via-blue-600 to-purple-600 relative overflow-hidden group">
+                    <div class="absolute inset-0 flex items-center justify-center transition-transform group-hover:scale-110 duration-700">
+                        <i class="fas fa-shopping-cart text-white text-8xl opacity-20"></i>
+                    </div>
+                    <div class="absolute top-4 right-4 glass-advanced px-4 py-2 rounded-lg">
+                        <span class="text-white font-bold text-sm">Django</span>
+                    </div>
+                </div>
+                <div class="p-8">
+                    <div class="flex items-center gap-4 mb-5">
+                        <div class="w-14 h-14 rounded-xl bg-gradient-to-br from-purple-500 to-blue-600 flex items-center justify-center shadow-lg hover-rotate">
+                            <i class="fas fa-shopping-cart text-white text-xl"></i>
+                        </div>
+                        <h3 class="text-3xl font-bold text-white">E-Commerce API</h3>
+                    </div>
+                    <p class="text-gray-300 mb-6 text-base leading-relaxed">Scalable Django REST API for e-commerce with real-time inventory, Stripe payments, and comprehensive admin dashboard serving 10K+ daily requests.</p>
+                    <div class="flex flex-wrap gap-3 mb-8">
+                        <span class="px-4 py-2 rounded-xl text-sm font-semibold bg-purple-500/20 text-purple-300 border border-purple-500/40">Django</span>
+                        <span class="px-4 py-2 rounded-xl text-sm font-semibold bg-purple-500/20 text-purple-300 border border-purple-500/40">PostgreSQL</span>
+                        <span class="px-4 py-2 rounded-xl text-sm font-semibold bg-purple-500/20 text-purple-300 border border-purple-500/40">Stripe API</span>
+                        <span class="px-4 py-2 rounded-xl text-sm font-semibold bg-purple-500/20 text-purple-300 border border-purple-500/40">Redis</span>
+                    </div>
+                    <div class="flex gap-4">
+                        <button class="flex-1 btn-advanced py-3 rounded-xl text-white font-bold text-sm hover:scale-105 transition-transform" onclick="openProject('ecommerce')">
+                            <span class="relative z-10">View Project</span>
+                        </button>
+                        <button class="flex-1 border-2 border-purple-500/50 py-3 rounded-xl text-purple-300 font-bold text-sm hover:bg-purple-500/10 hover:scale-105 transition-all" onclick="openGithub('ecommerce')">
+                            <i class="fab fa-github mr-2"></i>Code
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Project 2 -->
+            <div class="reveal-element rotate-right card-3d-advanced glass-advanced rounded-3xl overflow-hidden border-2 border-blue-500/30 hover:border-blue-500/60 transition-all">
+                <div class="h-64 bg-gradient-to-br from-blue-600 via-cyan-600 to-blue-600 relative overflow-hidden group">
+                    <div class="absolute inset-0 flex items-center justify-center transition-transform group-hover:scale-110 duration-700">
+                        <i class="fas fa-brain text-white text-8xl opacity-20"></i>
+                    </div>
+                    <div class="absolute top-4 right-4 glass-advanced px-4 py-2 rounded-lg">
+                        <span class="text-white font-bold text-sm">FastAPI</span>
+                    </div>
+                </div>
+                <div class="p-8">
+                    <div class="flex items-center gap-4 mb-5">
+                        <div class="w-14 h-14 rounded-xl bg-gradient-to-br from-blue-500 to-cyan-600 flex items-center justify-center shadow-lg hover-rotate">
+                            <i class="fas fa-brain text-white text-xl"></i>
+                        </div>
+                        <h3 class="text-3xl font-bold text-white">AI Content Generator</h3>
+                    </div>
+                    <p class="text-gray-300 mb-6 text-base leading-relaxed">FastAPI application generating SEO-optimized content using OpenAI. Features user auth, subscription tiers, usage tracking, and React dashboard.</p>
+                    <div class="flex flex-wrap gap-3 mb-8">
+                        <span class="px-4 py-2 rounded-xl text-sm font-semibold bg-blue-500/20 text-blue-300 border border-blue-500/40">FastAPI</span>
+                        <span class="px-4 py-2 rounded-xl text-sm font-semibold bg-blue-500/20 text-blue-300 border border-blue-500/40">OpenAI API</span>
+                        <span class="px-4 py-2 rounded-xl text-sm font-semibold bg-blue-500/20 text-blue-300 border border-blue-500/40">React</span>
+                        <span class="px-4 py-2 rounded-xl text-sm font-semibold bg-blue-500/20 text-blue-300 border border-blue-500/40">JWT</span>
+                    </div>
+                    <div class="flex gap-4">
+                        <button class="flex-1 btn-advanced py-3 rounded-xl text-white font-bold text-sm hover:scale-105 transition-transform" onclick="openProject('ai-generator')">
+                            <span class="relative z-10">View Project</span>
+                        </button>
+                        <button class="flex-1 border-2 border-blue-500/50 py-3 rounded-xl text-blue-300 font-bold text-sm hover:bg-blue-500/10 hover:scale-105 transition-all" onclick="openGithub('ai-generator')">
+                            <i class="fab fa-github mr-2"></i>Code
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Project 3 -->
+            <div class="reveal-element rotate-left card-3d-advanced glass-advanced rounded-3xl overflow-hidden border-2 border-indigo-500/30 hover:border-indigo-500/60 transition-all">
+                <div class="h-64 bg-gradient-to-br from-indigo-600 via-purple-600 to-indigo-600 relative overflow-hidden group">
+                    <div class="absolute inset-0 flex items-center justify-center transition-transform group-hover:scale-110 duration-700">
+                        <i class="fas fa-chart-line text-white text-8xl opacity-20"></i>
+                    </div>
+                    <div class="absolute top-4 right-4 glass-advanced px-4 py-2 rounded-lg">
+                        <span class="text-white font-bold text-sm">Python</span>
+                    </div>
+                </div>
+                <div class="p-8">
+                    <div class="flex items-center gap-4 mb-5">
+                        <div class="w-14 h-14 rounded-xl bg-gradient-to-br from-indigo-500 to-purple-600 flex items-center justify-center shadow-lg hover-rotate">
+                            <i class="fas fa-chart-line text-white text-xl"></i>
+                        </div>
+                        <h3 class="text-3xl font-bold text-white">Analytics Dashboard</h3>
+                    </div>
+                    <p class="text-gray-300 mb-6 text-base leading-relaxed">Full-stack analytics platform with Python backend processing real-time data and React frontend with interactive visualizations and custom reporting.</p>
+                    <div class="flex flex-wrap gap-3 mb-8">
+                        <span class="px-4 py-2 rounded-xl text-sm font-semibold bg-indigo-500/20 text-indigo-300 border border-indigo-500/40">Python</span>
+                        <span class="px-4 py-2 rounded-xl text-sm font-semibold bg-indigo-500/20 text-indigo-300 border border-indigo-500/40">Pandas</span>
+                        <span class="px-4 py-2 rounded-xl text-sm font-semibold bg-indigo-500/20 text-indigo-300 border border-indigo-500/40">Chart.js</span>
+                        <span class="px-4 py-2 rounded-xl text-sm font-semibold bg-indigo-500/20 text-indigo-300 border border-indigo-500/40">WebSocket</span>
+                    </div>
+                    <div class="flex gap-4">
+                        <button class="flex-1 btn-advanced py-3 rounded-xl text-white font-bold text-sm hover:scale-105 transition-transform" onclick="openProject('analytics')">
+                            <span class="relative z-10">View Project</span>
+                        </button>
+                        <button class="flex-1 border-2 border-indigo-500/50 py-3 rounded-xl text-indigo-300 font-bold text-sm hover:bg-indigo-500/10 hover:scale-105 transition-all" onclick="openGithub('analytics')">
+                            <i class="fab fa-github mr-2"></i>Code
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Project 4 -->
+            <div class="reveal-element rotate-right card-3d-advanced glass-advanced rounded-3xl overflow-hidden border-2 border-pink-500/30 hover:border-pink-500/60 transition-all">
+                <div class="h-64 bg-gradient-to-br from-pink-600 via-rose-600 to-pink-600 relative overflow-hidden group">
+                    <div class="absolute inset-0 flex items-center justify-center transition-transform group-hover:scale-110 duration-700">
+                        <i class="fas fa-cogs text-white text-8xl opacity-20"></i>
+                    </div>
+                    <div class="absolute top-4 right-4 glass-advanced px-4 py-2 rounded-lg">
+                        <span class="text-white font-bold text-sm">Automation</span>
+                    </div>
+                </div>
+                <div class="p-8">
+                    <div class="flex items-center gap-4 mb-5">
+                        <div class="w-14 h-14 rounded-xl bg-gradient-to-br from-pink-500 to-rose-600 flex items-center justify-center shadow-lg hover-rotate">
+                            <i class="fas fa-cogs text-white text-xl"></i>
+                        </div>
+                        <h3 class="text-3xl font-bold text-white">Task Automation Suite</h3>
+                    </div>
+                    <p class="text-gray-300 mb-6 text-base leading-relaxed">Python automation tool managing repetitive tasks with email notifications, file processing, webhook integrations, and scheduled task execution.</p>
+                    <div class="flex flex-wrap gap-3 mb-8">
+                        <span class="px-4 py-2 rounded-xl text-sm font-semibold bg-pink-500/20 text-pink-300 border border-pink-500/40">Python</span>
+                        <span class="px-4 py-2 rounded-xl text-sm font-semibold bg-pink-500/20 text-pink-300 border border-pink-500/40">Celery</span>
+                        <span class="px-4 py-2 rounded-xl text-sm font-semibold bg-pink-500/20 text-pink-300 border border-pink-500/40">Redis</span>
+                        <span class="px-4 py-2 rounded-xl text-sm font-semibold bg-pink-500/20 text-pink-300 border border-pink-500/40">Docker</span>
+                    </div>
+                    <div class="flex gap-4">
+                        <button class="flex-1 btn-advanced py-3 rounded-xl text-white font-bold text-sm hover:scale-105 transition-transform" onclick="openProject('automation')">
+                            <span class="relative z-10">View Project</span>
+                        </button>
+                        <button class="flex-1 border-2 border-pink-500/50 py-3 rounded-xl text-pink-300 font-bold text-sm hover:bg-pink-500/10 hover:scale-105 transition-all" onclick="openGithub('automation')">
+                            <i class="fab fa-github mr-2"></i>Code
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="text-center mt-16 reveal-element">
+            <button class="btn-advanced px-12 py-5 rounded-xl text-white font-bold text-lg" onclick="viewAllProjects()">
+                    <span class="relative z-10 flex items-center gap-3">
+                        View All Projects
+                        <i class="fas fa-external-link-alt"></i>
+                    </span>
+            </button>
+        </div>
+    </div>
+</section>
+
+<!-- Contact Section -->
+<section id="contact" class="py-28 bg-gradient-to-b from-slate-900/50 to-slate-950 relative">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="text-center mb-20 reveal-element">
+            <h2 class="text-6xl font-extrabold mb-6 text-white">Get In Touch</h2>
+            <div class="w-24 h-1.5 bg-gradient-to-r from-purple-500 to-blue-500 mx-auto rounded-full shadow-lg"></div>
+            <p class="text-gray-400 text-xl mt-6">Let's build something amazing together</p>
+        </div>
+
+        <div class="grid grid-cols-1 lg:grid-cols-2 gap-16">
+            <div class="reveal-element rotate-left space-y-8">
+                <h3 class="text-3xl font-bold text-white mb-8">Let's Connect</h3>
+
+                <div class="space-y-6">
+                    <div class="flex items-center gap-6 glass-advanced p-6 rounded-2xl card-3d-advanced border border-purple-500/30">
+                        <div class="w-16 h-16 rounded-xl bg-gradient-to-br from-purple-500 to-blue-600 flex items-center justify-center flex-shrink-0 shadow-lg">
+                            <i class="fas fa-envelope text-white text-2xl"></i>
+                        </div>
+                        <div>
+                            <p class="text-gray-400 text-sm mb-1">Email</p>
+                            <a href="mailto:rohailrahmat0@gmail.com" class="text-white font-bold text-lg hover:text-purple-400 transition-colors">rohailrahmat0@gmail.com</a>
+                        </div>
+                    </div>
+
+                    <div class="flex items-center gap-6 glass-advanced p-6 rounded-2xl card-3d-advanced border border-blue-500/30">
+                        <div class="w-16 h-16 rounded-xl bg-gradient-to-br from-blue-500 to-cyan-600 flex items-center justify-center flex-shrink-0 shadow-lg">
+                            <i class="fas fa-phone text-white text-2xl"></i>
+                        </div>
+                        <div>
+                            <p class="text-gray-400 text-sm mb-1">Phone</p>
+                            <a href="tel:+92" class="text-white font-bold text-lg hover:text-blue-400 transition-colors">+92 355 5259285</a>
+                        </div>
+                    </div>
+
+                    <div class="flex items-center gap-6 glass-advanced p-6 rounded-2xl card-3d-advanced border border-emerald-500/30">
+                        <div class="w-16 h-16 rounded-xl bg-gradient-to-br from-emerald-500 to-teal-600 flex items-center justify-center flex-shrink-0 shadow-lg">
+                            <i class="fas fa-map-marker-alt text-white text-2xl"></i>
+                        </div>
+                        <div>
+                            <p class="text-gray-400 text-sm mb-1">Location</p>
+                            <p class="text-white font-bold text-lg">Gilgit-Baltistan, Pakistan</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="pt-8">
+                    <h4 class="text-white font-bold text-xl mb-6">Follow Me</h4>
+                    <div class="flex gap-4">
+                        <a href="https://github.com/rohailrahmat" class="w-14 h-14 rounded-xl bg-gradient-to-br from-purple-500 to-blue-600 flex items-center justify-center hover:scale-110 transition-transform shadow-lg">
+                            <i class="fab fa-github text-white text-xl"></i>
+                        </a>
+                        <a href="https://www.linkedin.com/in/rohail-rahmat/" class="w-14 h-14 rounded-xl bg-gradient-to-br from-blue-500 to-cyan-600 flex items-center justify-center hover:scale-110 transition-transform shadow-lg">
+                            <i class="fab fa-linkedin text-white text-xl"></i>
+                        </a>
+                        <a href="https://www.instagram.com/dreamgilgitai/?hl=en" class="w-14 h-14 rounded-xl bg-gradient-to-br from-pink-500 to-rose-600 flex items-center justify-center hover:scale-110 transition-transform shadow-lg">
+                            <i class="fab fa-instagram text-white text-xl"></i>
+                        </a>
+                        <a href="https://www.facebook.com/rohailrahmathilbi/" class="w-14 h-14 rounded-xl bg-gradient-to-br from-indigo-500 to-purple-600 flex items-center justify-center hover:scale-110 transition-transform shadow-lg">
+                            <i class="fab fa-facebook text-white text-xl"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="reveal-element rotate-right">
+                <div class="glass-advanced rounded-3xl p-8 border-2 border-purple-500/30">
+                    <form id="contactForm" class="space-y-6">
+                        <div>
+                            <label class="text-white font-semibold mb-2 block">Name</label>
+                            <input type="text" name="name" required class="w-full px-6 py-4 rounded-xl bg-slate-900/50 border border-purple-500/30 text-white focus:border-purple-500 focus:outline-none transition-colors">
+                        </div>
+
+                        <div>
+                            <label class="text-white font-semibold mb-2 block">Email</label>
+                            <input type="email" name="email" required class="w-full px-6 py-4 rounded-xl bg-slate-900/50 border border-purple-500/30 text-white focus:border-purple-500 focus:outline-none transition-colors">
+                        </div>
+
+                        <div>
+                            <label class="text-white font-semibold mb-2 block">Subject</label>
+                            <input type="text" name="subject" required class="w-full px-6 py-4 rounded-xl bg-slate-900/50 border border-purple-500/30 text-white focus:border-purple-500 focus:outline-none transition-colors">
+                        </div>
+
+                        <div>
+                            <label class="text-white font-semibold mb-2 block">Message</label>
+                            <textarea name="message" rows="5" required class="w-full px-6 py-4 rounded-xl bg-slate-900/50 border border-purple-500/30 text-white focus:border-purple-500 focus:outline-none transition-colors resize-none"></textarea>
+                        </div>
+
+                        <button type="submit" class="w-full btn-advanced py-5 rounded-xl text-white font-bold text-lg">
+                                <span class="relative z-10 flex items-center justify-center gap-3">
+                                    Send Message
+                                    <i class="fas fa-paper-plane"></i>
+                                </span>
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Footer -->
+<footer class="py-12 bg-slate-950 border-t border-purple-500/20">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="text-center">
+            <p class="text-gray-400">© 2025 Rohail Rahmat. All rights reserved.</p>
+            <p class="text-gray-500 text-sm mt-2">Crafted with <i class="fas fa-heart text-red-500"></i> and Python</p>
+        </div>
+    </div>
+</footer>
+
+<script src="custom.js">
+
+</script>
+</body>
+</html>
